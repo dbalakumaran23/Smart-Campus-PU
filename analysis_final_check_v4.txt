@@ -1,0 +1,35 @@
+Analyzing Smart-Campus-PU...                                    
+
+warning • Unused import: 'package:flutter/material.dart' • lib/core/router/app_router.dart:1:8 • unused_import
+   info • 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/core/theme/clay_theme.dart:19:9 • deprecated_member_use
+   info • The type parameter name 'Type' matches a visible type name • lib/core/usecases/usecase.dart:4:24 • avoid_types_as_parameter_names
+warning • Unused import: '../../domain/usecases/get_current_user_usecase.dart' • lib/features/auth/presentation/logic/auth_notifier.dart:4:8 • unused_import
+warning • Unused import: '../../domain/usecases/logout_usecase.dart' • lib/features/auth/presentation/logic/auth_notifier.dart:6:8 • unused_import
+warning • Duplicate import • lib/features/auth/presentation/pages/login_page.dart:8:8 • duplicate_import
+warning • Unused import: '../logic/auth_dependency_injection.dart' • lib/features/auth/presentation/pages/login_page.dart:9:8 • unused_import
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/features/auth/presentation/pages/login_page.dart:163:31 • deprecated_member_use
+  error • Target of URI doesn't exist: '../../../../transport/presentation/logic/bus_tracking_notifier.dart' • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:5:8 • uri_does_not_exist
+  error • Undefined name 'busTrackingProvider' • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:20:37 • undefined_identifier
+  error • Undefined name 'busTrackingProvider' • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:24:16 • undefined_identifier
+  error • The property 'error' can't be unconditionally accessed because the receiver can be 'null' • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:25:16 • unchecked_use_of_nullable_value
+  error • The property 'error' can't be unconditionally accessed because the receiver can be 'null' • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:26:80 • unchecked_use_of_nullable_value
+  error • Undefined name 'busTrackingProvider' • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:67:38 • undefined_identifier
+  error • Undefined name 'busTrackingProvider' • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:69:38 • undefined_identifier
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:72:25 • deprecated_member_use
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:74:37 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:83:57 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:84:22 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:148:20 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dashboard/presentation/pages/student_home_page.dart:125:13 • prefer_const_constructors
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/features/dashboard/presentation/pages/vendor_dashboard_page.dart:102:13 • deprecated_member_use
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/features/dashboard/presentation/pages/vendor_dashboard_page.dart:103:25 • deprecated_member_use
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/features/dashboard/presentation/pages/vendor_dashboard_page.dart:104:25 • deprecated_member_use
+warning • Unused import: '../../../auth/presentation/logic/auth_notifier.dart' • lib/features/onboarding/presentation/pages/welcome_page.dart:4:8 • unused_import
+   info • Use 'const' with the constructor to improve performance • lib/features/services/presentation/pages/food_ordering_page.dart:97:19 • prefer_const_constructors
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/features/services/presentation/pages/taxi_booking_page.dart:48:19 • deprecated_member_use
+   info • 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre • lib/features/services/presentation/pages/taxi_booking_page.dart:94:9 • deprecated_member_use
+   info • 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre • lib/features/services/presentation/pages/taxi_booking_page.dart:95:9 • deprecated_member_use
+warning • Unused import: '../../domain/repositories/bus_repository.dart' • lib/features/transport/presentation/logic/bus_tracking_notifier.dart:5:8 • unused_import
+  error • Directives must appear before any declarations • lib/features/transport/presentation/logic/bus_tracking_notifier.dart:96:1 • directive_after_declaration
+   info • 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/main.dart:32:81 • deprecated_member_use
+

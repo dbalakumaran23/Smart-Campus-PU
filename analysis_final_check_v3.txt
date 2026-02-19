@@ -1,0 +1,71 @@
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 92.0.0 (95.0.0 available)
+  analyzer 9.0.0 (10.1.0 available)
+  analyzer_buffer 0.3.0 (0.3.1 available)
+  app_links 6.4.1 (7.0.0 available)
+  dart_style 3.1.3 (3.1.5 available)
++ dbus 0.7.12
++ geoclue 0.1.1
++ geolocator 14.0.2
++ geolocator_android 5.0.2
++ geolocator_apple 2.3.13
++ geolocator_linux 0.2.4
++ geolocator_platform_interface 4.2.6
++ geolocator_web 4.1.3
++ geolocator_windows 0.2.5
+  google_fonts 8.0.1 (8.0.2 available)
++ gsettings 0.2.8
+  meta 1.17.0 (1.18.1 available)
++ package_info_plus 9.0.0
++ package_info_plus_platform_interface 3.2.1
++ petitparser 7.0.2
++ uuid 4.5.2
++ win32 5.15.0
++ xml 6.6.1
+Changed 16 dependencies!
+7 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing Smart-Campus-PU...                                    
+
+warning • Unused import: 'package:flutter/material.dart' • lib/core/router/app_router.dart:1:8 • unused_import
+   info • 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/core/theme/clay_theme.dart:19:9 • deprecated_member_use
+   info • The type parameter name 'Type' matches a visible type name • lib/core/usecases/usecase.dart:4:24 • avoid_types_as_parameter_names
+warning • Unused import: '../../domain/usecases/get_current_user_usecase.dart' • lib/features/auth/presentation/logic/auth_notifier.dart:4:8 • unused_import
+warning • Unused import: '../../domain/usecases/logout_usecase.dart' • lib/features/auth/presentation/logic/auth_notifier.dart:6:8 • unused_import
+warning • Duplicate import • lib/features/auth/presentation/pages/login_page.dart:8:8 • duplicate_import
+warning • Unused import: '../logic/auth_dependency_injection.dart' • lib/features/auth/presentation/pages/login_page.dart:9:8 • unused_import
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/features/auth/presentation/pages/login_page.dart:163:31 • deprecated_member_use
+  error • Target of URI doesn't exist: '../../../../transport/presentation/logic/bus_tracking_notifier.dart' • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:5:8 • uri_does_not_exist
+  error • Undefined name 'busTrackingProvider' • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:20:37 • undefined_identifier
+  error • Undefined name 'busTrackingProvider' • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:24:16 • undefined_identifier
+  error • The property 'error' can't be unconditionally accessed because the receiver can be 'null' • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:25:16 • unchecked_use_of_nullable_value
+  error • The property 'error' can't be unconditionally accessed because the receiver can be 'null' • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:26:80 • unchecked_use_of_nullable_value
+  error • Undefined name 'busTrackingProvider' • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:67:38 • undefined_identifier
+  error • Undefined name 'busTrackingProvider' • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:69:38 • undefined_identifier
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:72:25 • deprecated_member_use
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:74:37 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:83:57 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:84:22 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dashboard/presentation/pages/driver_dashboard_page.dart:148:20 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dashboard/presentation/pages/student_home_page.dart:125:13 • prefer_const_constructors
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/features/dashboard/presentation/pages/vendor_dashboard_page.dart:102:13 • deprecated_member_use
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/features/dashboard/presentation/pages/vendor_dashboard_page.dart:103:25 • deprecated_member_use
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/features/dashboard/presentation/pages/vendor_dashboard_page.dart:104:25 • deprecated_member_use
+warning • Unused import: '../../../auth/presentation/logic/auth_notifier.dart' • lib/features/onboarding/presentation/pages/welcome_page.dart:4:8 • unused_import
+   info • Use 'const' with the constructor to improve performance • lib/features/services/presentation/pages/food_ordering_page.dart:97:19 • prefer_const_constructors
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/features/services/presentation/pages/taxi_booking_page.dart:48:19 • deprecated_member_use
+   info • 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre • lib/features/services/presentation/pages/taxi_booking_page.dart:94:9 • deprecated_member_use
+   info • 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre • lib/features/services/presentation/pages/taxi_booking_page.dart:95:9 • deprecated_member_use
+warning • Unused import: '../../domain/repositories/bus_repository.dart' • lib/features/transport/presentation/logic/bus_tracking_notifier.dart:5:8 • unused_import
+  error • Directives must appear before any declarations • lib/features/transport/presentation/logic/bus_tracking_notifier.dart:96:1 • directive_after_declaration
+  error • Target of URI doesn't exist: '../data/datasources/bus_remote_data_source.dart' • lib/features/transport/transport_dependency_injection.dart:3:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../data/datasources/bus_remote_data_source_impl.dart' • lib/features/transport/transport_dependency_injection.dart:4:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../data/repositories/bus_repository_impl.dart' • lib/features/transport/transport_dependency_injection.dart:5:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../domain/repositories/bus_repository.dart' • lib/features/transport/transport_dependency_injection.dart:6:8 • uri_does_not_exist
+  error • The name 'BusRemoteDataSource' isn't a type, so it can't be used as a type argument • lib/features/transport/transport_dependency_injection.dart:9:46 • non_type_as_type_argument
+  error • The function 'BusRemoteDataSourceImpl' isn't defined • lib/features/transport/transport_dependency_injection.dart:10:10 • undefined_function
+  error • The name 'BusRepository' isn't a type, so it can't be used as a type argument • lib/features/transport/transport_dependency_injection.dart:14:40 • non_type_as_type_argument
+  error • The function 'BusRepositoryImpl' isn't defined • lib/features/transport/transport_dependency_injection.dart:15:10 • undefined_function
+   info • 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/main.dart:32:81 • deprecated_member_use
+
